@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Сортировка лайков SoundCloud",
+  "version": "1.5",
+  "description": "Сортирует лайки по названию и дате добавления",
+  "icons": { "128": "icon128.png" },
+  "content_scripts": [{ "matches": ["https://soundcloud.com/*"], "js": ["content.js"] }]
+}
