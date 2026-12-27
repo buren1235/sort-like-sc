@@ -14,9 +14,7 @@
 # sort-like-sc
 ру:позволяет сортировать лайки по алфавиту/от старых к новым/сортирует по годам 
 
-en:allows you to sort likes alphabetically/from old to new/sort by year
-
-Установка/Install
+Установка
 
 ру:
 
@@ -26,10 +24,3 @@ en:allows you to sort likes alphabetically/from old to new/sort by year
 
 3.«Загрузить распакованное расширение» → выберите распакованную папку.
 
-en:
-
-1.Code → Download ZIP, unpack the archive.
-
-2.Open chrome://extensions and enable “Developer Mode”.
-
-3.“Load unpacked extension” → select the unpacked folder.
